@@ -1,0 +1,13 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-rTTgn81uvqSXa8vRQNbWkflOpsmG5ZW0+3256FvEzAU=' 'sha256-P7vKxb64sq//tw/MJCHqjMa/LlqdSuDDjN1VBQnpMUw=' 'sha256-15qfUkkQFh6CCtTxtF15YVK3YlhrqZw+3JqmgUAlKgI=' 'sha256-HDOCIzuknEG1/nucZ4kDyGlFsDFrkFnDDdn4C/fIQoc=' 'sha256-TzQ7EAkkXfRkcnCtcsBkgWNiFA20gNXX7IFnAq9paGM=' 'sha256-BfzMq6gCm1YWhwTxlPe3zBhzAoLBGzua4Lv2E6b2KoI='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/js/*
+  Cache-Control: public, max-age=31536000, immutable
